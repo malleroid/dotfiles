@@ -69,3 +69,4 @@ cask "balenaetcher"               # Flash OS images to SD cards & USB drives
 cask "font-hackgen-nerd"          # HackGen Nerd Font
 cask "MonitorControl"             # Control external display brightness & volume
 cask "stats"                      # System monitor for the menu bar
+cask "thaw"                       # Open-source menu bar manager (maintained fork of Ice)
