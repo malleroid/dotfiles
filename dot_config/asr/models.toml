@@ -2,7 +2,8 @@
 # Resolved by the asr-model fish function; see docs/asr-models.md.
 #
 # Each engine table holds `default` and one sub-table per model:
-#   source   hf:<repo>              Hugging Face repo, pinned by `revision` (commit sha)
+#   source   hf:<repo>              Hugging Face repo, pinned by `revision` (commit sha);
+#                                   `file` names one file in it instead of the whole snapshot
 #            local:<path>           artifact built locally, described by `from` and `build`
 #            speech:<name>[:<type>] speech.cpp catalog entry, pinned by the speech.cpp version in mise
 #   aliases  other names accepted by -m

@@ -50,7 +50,7 @@ genuine short replies, and changed little at the region level.
 
 | Source | Stored in | Pinned by |
 |---|---|---|
-| `hf:<repo>` | Hugging Face cache (`~/.cache/huggingface/hub`, or `$HF_HUB_CACHE` / `$HF_HOME/hub`) | `revision`, a commit sha. The function passes the `snapshots/<sha>` directory as a path, since neither MLX CLI takes a revision |
+| `hf:<repo>` | Hugging Face cache (`~/.cache/huggingface/hub`, or `$HF_HUB_CACHE` / `$HF_HOME/hub`) | `revision`, a commit sha. The function passes the `snapshots/<sha>` directory as a path, since neither MLX CLI takes a revision, or the `file` in it when one is given (a GGUF for speech.cpp) |
 | `local:<path>` | the given path | not pinned; `from` and `build` say how it was made |
 | `speech:<name>[:<type>]` | `~/.cache/speech.cpp/models`, set by `SPEECH_MODEL_DIR` in `config.fish` (speech.cpp's own default is `~/Library/Caches/speech.cpp/models`) | the speech.cpp version pinned in `dot_config/mise/config.toml`; each release fixes the revision it fetches |
 

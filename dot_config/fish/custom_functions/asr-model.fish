@@ -55,13 +55,16 @@ function asr-model --description "Resolve an ASR model declared in ~/.config/asr
             set --local hub ~/.cache/huggingface/hub
             set -q HF_HOME; and set hub $HF_HOME/hub
             set -q HF_HUB_CACHE; and set hub $HF_HUB_CACHE
+            set --local file (echo $entry | jq -r '.file // empty')
             set --local dir $hub/models--(string replace --all -- / -- $repo)/snapshots/$rev
-            if not test -d $dir
-                echo "asr-model: $repo@$rev is not downloaded. Run:" >&2
-                echo "  hf download $repo --revision $rev" >&2
+            set --local target $dir
+            test -n "$file"; and set target $dir/$file
+            if not test -e $target
+                echo "asr-model: $repo@$rev $file is not downloaded. Run:" >&2
+                echo "  hf download $repo $file --revision $rev" >&2
                 return 1
             end
-            echo $dir
+            echo $target
         case 'local:*'
             set --local dir (string replace --regex '^local:~' $HOME -- $source)
             set dir (string replace local: '' -- $dir)
