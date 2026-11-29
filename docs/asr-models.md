@@ -70,6 +70,23 @@ deletes them.
 To change a pinned revision, update `revision` and download the new snapshot.
 Look up the current sha with `https://huggingface.co/api/models/<repo>` (`sha`).
 
+## Haas dialogue
+
+`speech-cpp.haas-dialogue` is DeNA's fine-tune of Haas-ja-v1.0 for spoken
+dialogue (backchannels, numbers, no output on noise-only audio). DeNA publishes
+only the NeMo checkpoint, and speech.cpp's converter runs Haas's prediction
+network on a CUDA GPU, so the manifest uses an unofficial conversion,
+`RumaStack/Haas-ja-v1.0-dialogue-GGUF`.
+
+Its F16 and Q8_0 files were checked against
+`dena-ai/Haas-ja-v1.0-dialogue@8722f3f855b2d6a1327d46c2d8d3dfaa842b5890`: all
+683 tensors, rebuilt from the checkpoint the way
+`reference/fastconformer/convert.py` writes them, match (F16 exactly after
+rounding, Q8_0 within 0.7 % relative error), as do the tokenizer pieces. The
+other metadata (decoding and custom vocabulary settings) was not compared.
+
+Switch to a speech.cpp catalog entry if one is released.
+
 ## Quantized Qwen3-ASR
 
 mlx-community's pre-quantized Qwen3-ASR variants ship the audio tower

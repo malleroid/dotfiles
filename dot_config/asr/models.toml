@@ -50,6 +50,11 @@ source = "speech:haas-ja-v1.0:q8_0"
 [speech-cpp.haas-q4]
 source = "speech:haas-ja-v1.0:q4_k"
 
+[speech-cpp.haas-dialogue]
+source = "hf:RumaStack/Haas-ja-v1.0-dialogue-GGUF"
+revision = "d9e77c42328e9fc38ced6aa196e9e2b7d3bc0e8e"
+file = "Haas-616M-ja-dialogue-v1.0-Q8_0.gguf"
+
 [speech-cpp.parakeet]
 source = "speech:parakeet-tdt_ctc-0.6b-ja:q8_0"
 
