@@ -26,7 +26,7 @@ jobs:
 
       - name: Install SkillSpector
         run: |
-          uv tool install "git+https://github.com/NVIDIA/SkillSpector.git@d695bf06922eabf07ba2c4bc0c91d4af932c512a" # v2.13.8
+          uv tool install "git+https://github.com/NVIDIA/SkillSpector.git@9af01233e8f77a83c230829787e243e56d5c24e7" # v2.13.9
           uv tool dir --bin >> "$GITHUB_PATH"
 
       - name: Scan
