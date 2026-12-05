@@ -42,6 +42,7 @@ cask "zed"                        # High-performance code editor by ex-Atom team
 cask "docker-desktop"             # Pack, ship and run any application as a lightweight container
 cask "tableplus"                  # Native GUI tool for relational databases
 cask "tabularis"                  # Open-source SQL workspace with a built-in MCP server
+cask "tabletist"                  # Rust database client with BigQuery/Parquet support (trial against tabularis)
 cask "ghostty"                    # Fast, native terminal emulator
 cask "kitty"                      # GPU-based terminal emulator (sub terminal for terminal-browser / fallback)
 cask "herdr-app"                  # Desktop app for running and supervising coding agents
