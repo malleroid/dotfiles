@@ -40,6 +40,7 @@ cask "zed"                        # High-performance code editor by ex-Atom team
 
 ## Dev
 cask "docker-desktop"             # Pack, ship and run any application as a lightweight container
+cask "kiri"                       # Open-source Docker-compatible container runtime (trial against docker-desktop)
 cask "tableplus"                  # Native GUI tool for relational databases
 cask "tabularis"                  # Open-source SQL workspace with a built-in MCP server
 cask "tabletist"                  # Rust database client with BigQuery/Parquet support (trial against tabularis)
