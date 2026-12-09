@@ -76,7 +76,7 @@ SLACK_SKIP_UPDATE = "1"
 "pipx:toot-tooi" = "latest"
 
 # Speech recognition (Haas-ja and other GGUF ASR models on Metal)
-"github:nyosegawa/speech.cpp" = "0.14.0"
+"github:nyosegawa/speech.cpp" = "0.15.0"
 
 # Rust
 "github:rust-lang/rust-analyzer" = "latest"
