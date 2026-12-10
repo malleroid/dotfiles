@@ -67,7 +67,7 @@ cask "raycast"                    # Control your tools with a few keystrokes
 cask "cyberduck"                  # Server and cloud storage browser
 
 ## System
-cask "balenaetcher"               # Flash OS images to SD cards & USB drives
+cask "etcher"                     # Flash OS images to SD cards & USB drives
 cask "font-hackgen-nerd"          # HackGen Nerd Font
 cask "MonitorControl"             # Control external display brightness & volume
 cask "stats"                      # System monitor for the menu bar
