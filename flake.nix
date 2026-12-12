@@ -73,6 +73,7 @@
           git # Distributed revision control system
           delta # Syntax-highlighting pager for git and diff output (brew: git-delta)
           gitui # Blazing fast terminal-ui for git written in rust
+          revdiff # TUI for annotating diffs and handing the notes to agents (trial against hunk)
 
           # ## Media
           ffmpeg # Play, record, convert, and stream audio and video

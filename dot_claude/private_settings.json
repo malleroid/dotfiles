@@ -378,7 +378,8 @@
     "feature-dev@claude-plugins-official": true,
     "slack@claude-plugins-official": true,
     "codex@openai-codex": true,
-    "yomiyasu@yomiyasu": true
+    "yomiyasu@yomiyasu": true,
+    "revdiff@revdiff": true
   },
   "extraKnownMarketplaces": {
     "openai-codex": {
@@ -391,6 +392,12 @@
       "source": {
         "source": "github",
         "repo": "nanaism/yomiyasu"
+      }
+    },
+    "revdiff": {
+      "source": {
+        "source": "github",
+        "repo": "umputun/revdiff"
       }
     }
   },
