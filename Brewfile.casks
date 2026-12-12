@@ -71,5 +71,6 @@ cask "cyberduck"                  # Server and cloud storage browser
 cask "etcher"                     # Flash OS images to SD cards & USB drives
 cask "font-hackgen-nerd"          # HackGen Nerd Font
 cask "MonitorControl"             # Control external display brightness & volume
+cask "osmates"                    # Windows/Linux/macOS VMs that AI agents can control via MCP (trial)
 cask "stats"                      # System monitor for the menu bar
 cask "thaw"                       # Open-source menu bar manager (maintained fork of Ice)
