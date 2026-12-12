@@ -2,6 +2,7 @@
 
 ## AI
 cask "block-goose"                # Open-source AI agent by Block
+cask "openworker"                 # Open-source AI agent with approval gates and sandboxing (trial against block-goose)
 cask "aqua-voice"                 # Voice AI interface
 cask "chatgpt"                    # OpenAI's unified Chat, Work, and Codex desktop app
 cask "claude"                     # Anthropic's Claude AI desktop app
