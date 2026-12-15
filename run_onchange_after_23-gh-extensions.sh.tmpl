@@ -5,7 +5,24 @@ if ! command -v gh >/dev/null 2>&1; then
   exit 0
 fi
 
+install_extension() {
+  local repo="$1"
+  local tag="$2"
+  local name="${repo#*/}"
+  name="${name#gh-}"
+  local current
+  current="$(gh extension list | awk -v repo="$repo" '$2 == repo { print $3 }')"
+
+  if [ "$current" = "$tag" ]; then
+    return
+  fi
+  if [ -n "$current" ]; then
+    gh extension remove "$name" || return
+  fi
+  gh extension install "$repo" --pin "$tag"
+}
+
 echo "Installing gh extensions..."
-gh extension install dlvhdr/gh-dash 2>/dev/null || true
-gh extension install seachicken/gh-poi 2>/dev/null || true
-gh extension install github/gh-stack 2>/dev/null || true
+install_extension dlvhdr/gh-dash v4.27.0 || true
+install_extension seachicken/gh-poi v0.18.8 || true
+install_extension github/gh-stack v0.3.0 || true
