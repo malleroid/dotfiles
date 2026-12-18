@@ -1,5 +1,12 @@
 #!/bin/bash
 
+# mise; self-updates via self_update.auto. Check the path, not PATH, so a
+# leftover package-manager copy does not skip the install.
+if [ ! -x "$HOME/.local/bin/mise" ]; then
+  echo "Installing mise..."
+  curl -fsSL https://mise.run | sh
+fi
+
 # ollama
 if ! command -v ollama >/dev/null 2>&1; then
   echo "Installing ollama..."

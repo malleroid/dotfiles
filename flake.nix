@@ -38,7 +38,6 @@
           act # Run your GitHub Actions locally
           code2prompt # CLI tool to convert your codebase into a single LLM prompt
           jira-cli-go # Feature-rich interactive Jira command-line (brew: jira-cli)
-          mise # Polyglot runtime manager (asdf rust clone)
           neovim # Ambitious Vim-fork focused on extensibility and agility
           scc # Fast and accurate code counter with complexity and COCOMO estimates
           tree-sitter # Parser generator CLI (required by nvim-treesitter main branch)

@@ -2,6 +2,9 @@
 # https://mise.jdx.dev/configuration.html
 
 [settings]
+# Standalone install from mise.run; update before eligible commands (e.g. mise upgrade)
+self_update.auto = true
+
 # Enable support for legacy version files (.node-version, .ruby-version, etc.)
 legacy_version_file = true
 
