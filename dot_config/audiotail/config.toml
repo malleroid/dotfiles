@@ -1,0 +1,18 @@
+# audiotail config; see https://github.com/malleroid/audiotail#config-file
+# Where recordings go is passed with -o by the caller (e.g. the vault's skill).
+rate = 16000              # matches speech.cpp's stdin PCM
+output_format = "flac"
+stop_after_silence = 10   # minutes
+mic = false               # the mic is transcribed separately (speech asr --live)
+
+[apps.slack]
+macos = ["com.tinyspeck.slackmacgap"]
+
+[apps.zoom]
+macos = ["us.zoom.xos"]
+
+[apps.discord]
+macos = ["com.hnc.Discord"]
+
+[apps.meet]
+macos = ["com.vivaldi.Vivaldi"]   # Meet runs in Vivaldi; captures all of its tabs
