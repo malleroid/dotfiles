@@ -56,6 +56,8 @@ JSON 配列が得られる。続けて `read_db` の `query`（`entries`、`wher
 - `Brewfile.formulae` / `Brewfile.casks`: Homebrew で入れているもの
 - `dot_config/mise/config.toml`: mise で入れているもの（`npm:` 等のバックエンド含む）
 
+続けて `references/stack-profile.md` を読み、パッケージ一覧からは分からない運用の事情を把握する。
+
 新着がこのどれかに既にある物の brew 版なら `related` とする。
 各件を name / desc / homepage から次のどれかに分類し、理由を 1 行書く。
 
@@ -92,6 +94,8 @@ JSON 配列が得られる。続けて `read_db` の `query`（`entries`、`wher
 【判定】
 - 採用 / 試す / 保留 / 見送り のいずれかと、その理由 1〜2 行
 ```
+
+判定は `references/stack-profile.md` の「採用判定の基準」に従う。保留には見直すきっかけを書く。
 
 確認できなかった事実は推測で埋めず「未確認」と書く。
 
