@@ -82,6 +82,9 @@ SLACK_SKIP_UPDATE = "1"
 # Speech recognition (Haas-ja and other GGUF ASR models on Metal)
 "github:nyosegawa/speech.cpp" = "0.20.0"
 
+# Audio capture (per-app Core Audio process taps, macOS only)
+"github:malleroid/audiotail" = "0.1.1"
+
 # Rust
 "github:rust-lang/rust-analyzer" = "latest"
 
