@@ -4,3 +4,9 @@
 # This list is transient: it is evaluated on every apply, so drop an entry once every
 # machine has applied it. Left in place, it silently deletes anything that later reuses
 # the same path.
+
+# beads (bd), replaced by agent-queue
+.local/bin/bd
+.local/bin/beads
+.beads
+.config/bd
