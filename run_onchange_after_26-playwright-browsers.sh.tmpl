@@ -10,9 +10,9 @@
 # It stays empty until playwright-mcp is installed, which costs one extra run on
 # a fresh machine.
 #
-# chromium revision: {{ output "sh" "-c" "jq -r '.browsers[]|select(.name==\"chromium\").revision' \"$HOME/.local/share/mise/installs/npm-playwright-mcp/latest/lib/node_modules/@playwright/mcp/node_modules/playwright-core/browsers.json\" 2>/dev/null || true" }}
+# chromium revision: {{ output "sh" "-c" "jq -r '.browsers[]|select(.name==\"chromium\").revision' \"$HOME/.local/share/mise/installs/npm-playwright-mcp/latest/node_modules/.mise/node_modules/playwright-core/browsers.json\" 2>/dev/null || true" }}
 
-core="$HOME/.local/share/mise/installs/npm-playwright-mcp/latest/lib/node_modules/@playwright/mcp/node_modules/playwright-core"
+core="$HOME/.local/share/mise/installs/npm-playwright-mcp/latest/node_modules/.mise/node_modules/playwright-core"
 
 if [ ! -d "$core" ]; then
   echo "playwright-mcp not installed, skipping"
