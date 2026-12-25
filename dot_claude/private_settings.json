@@ -234,7 +234,10 @@
       "mcp__playwright-mcp__browser_type"
     ],
     "deny": [
-      "Bash(gh pr merge *)"
+      "Bash(gh pr merge *)",
+      "mcp__playwright-login__browser_evaluate",
+      "mcp__playwright-login__browser_file_upload",
+      "mcp__playwright-login__browser_run_code_unsafe"
     ],
     "ask": [
       "Bash(gh api --method DELETE *)",

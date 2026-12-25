@@ -23,6 +23,9 @@ tmp/**
 .config/fish/themes/**
 .config/fish/fish_variables
 
+# Logged-in browser profile, must never enter this public repo
+.local/share/agent-browser/**
+
 # OS-specific files: `<name>.<os>.fish` is deployed only to its own OS
 {{ if ne .chezmoi.os "darwin" }}
 .config/fish/custom_conf.d/*.darwin.fish

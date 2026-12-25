@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Playwright MCP server on a dedicated Chrome profile that stays logged in.
+# The profile holds live sessions: treat it as a credential, never copy it here.
+set -euo pipefail
+
+profile="${XDG_DATA_HOME:-$HOME/.local/share}/agent-browser/profile"
+
+mkdir -p "$profile"
+chmod 700 "$profile"
+
+exec playwright-mcp --browser chrome --user-data-dir "$profile" "$@"

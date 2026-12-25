@@ -148,19 +148,23 @@ for name in (jq -r 'keys[]' "$servers_config")
     # Antigravity CLI (agy): write to ~/.gemini/config/mcp_config.json (global)
     # NOTE: agy creates this file empty on first run, so check size (-s) not just
     # existence (-f) — otherwise jq would read invalid (empty) JSON.
-    set agy_cfg "$HOME/.gemini/config/mcp_config.json"
-    mkdir -p (dirname "$agy_cfg")
-    if not test -s "$agy_cfg"
-        echo '{"mcpServers":{}}' > "$agy_cfg"
+    if contains -- agy $excluded
+        echo "  ⏭️  Antigravity CLI (excluded)"
+    else
+        set agy_cfg "$HOME/.gemini/config/mcp_config.json"
+        mkdir -p (dirname "$agy_cfg")
+        if not test -s "$agy_cfg"
+            echo '{"mcpServers":{}}' > "$agy_cfg"
+        end
+        set entry (jq -c --arg n $name \
+            '{command: .[$n].command, args: .[$n].args, env: .[$n].env}' \
+            "$servers_config")
+        jq --arg n $name --argjson e $entry '.mcpServers[$n] = $e' "$agy_cfg" \
+            > "$script_dir/_tmp_agy.json"
+        and mv "$script_dir/_tmp_agy.json" "$agy_cfg"
+        and echo "  ✅ Antigravity CLI (agy)"
+        or  echo "  ❌ Antigravity CLI (failed)"
     end
-    set entry (jq -c --arg n $name \
-        '{command: .[$n].command, args: .[$n].args, env: .[$n].env}' \
-        "$servers_config")
-    jq --arg n $name --argjson e $entry '.mcpServers[$n] = $e' "$agy_cfg" \
-        > "$script_dir/_tmp_agy.json"
-    and mv "$script_dir/_tmp_agy.json" "$agy_cfg"
-    and echo "  ✅ Antigravity CLI (agy)"
-    or  echo "  ❌ Antigravity CLI (failed)"
 end
 
 # ── 2. Local HTTP servers (Claude Code + Claude Desktop) ──

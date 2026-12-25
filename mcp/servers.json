@@ -16,6 +16,12 @@
     "args": ["--headless"],
     "env": {}
   },
+  "playwright-login": {
+    "command": "playwright-login",
+    "args": [],
+    "env": {},
+    "exclude_clients": ["desktop", "copilot", "codex", "agy"]
+  },
   "rails-mcp-server": {
     "command": "rails-mcp-server",
     "args": [],
