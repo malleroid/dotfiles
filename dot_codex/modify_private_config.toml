@@ -6,9 +6,9 @@ existing=$(cat)
 
 # --- Managed base config ---
 base=$(cat << 'EOF'
-model = "gpt-6.1-sol"
+model = "gpt-6.3-astra"
 personality = "pragmatic"
-model_reasoning_effort = "medium"
+model_reasoning_effort = "low"
 sandbox_mode = "workspace-write"
 
 [sandbox_workspace_write]
