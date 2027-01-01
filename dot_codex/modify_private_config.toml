@@ -39,10 +39,6 @@ args = ["--headless"]
 [mcp_servers.rails-mcp-server]
 command = "rails-mcp-server"
 
-[mcp_servers.serena]
-command = "uvx"
-args = ["--from", "git+https://github.com/oraios/serena", "serena", "start-mcp-server", "--enable-web-dashboard", "false"]
-
 [plugins."github@openai-curated"]
 enabled = true
 

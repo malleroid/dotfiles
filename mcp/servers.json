@@ -1,16 +1,4 @@
 {
-  "serena": {
-    "command": "uvx",
-    "args": [
-      "--from",
-      "git+https://github.com/oraios/serena",
-      "serena",
-      "start-mcp-server",
-      "--enable-web-dashboard",
-      "false"
-    ],
-    "env": {}
-  },
   "playwright-mcp": {
     "command": "playwright-mcp",
     "args": ["--headless"],

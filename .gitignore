@@ -1,6 +1,5 @@
 **/.claude/settings.local.json
 **/settings.local.json
-.serena/
 .chezmoi.toml
 
 # Scratch dir for temp files (the ./tmp/ mandated by CLAUDE.md)

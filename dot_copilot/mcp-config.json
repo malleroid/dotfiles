@@ -21,18 +21,6 @@
       "args": [],
       "env": {}
     },
-    "serena": {
-      "command": "uvx",
-      "args": [
-        "--from",
-        "git+https://github.com/oraios/serena",
-        "serena",
-        "start-mcp-server",
-        "--enable-web-dashboard",
-        "false"
-      ],
-      "env": {}
-    },
     "grafana": {
       "command": "mcp-grafana",
       "args": [],
