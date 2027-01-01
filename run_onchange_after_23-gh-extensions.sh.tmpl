@@ -11,7 +11,7 @@ install_extension() {
   local name="${repo#*/}"
   name="${name#gh-}"
   local current
-  current="$(gh extension list | awk -v repo="$repo" '$2 == repo { print $3 }')"
+  current="$(gh extension list | awk -F'\t' -v repo="$repo" '$2 == repo { print $3 }')"
 
   if [ "$current" = "$tag" ]; then
     return
